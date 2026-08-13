@@ -43,7 +43,7 @@ const KnowUs = () => {
   return (
     <div
       ref={horiscroll}
-      className=" horizontal-text  font-[text-font] tracking-tight h-screen pl-[210vw]  whitespace-nowrap  flex justify-center items-center text-black text-[13vw]"
+      className=" horizontal-text font-[text-font] tracking-tight h-screen pl-[210vw]  whitespace-nowrap  flex justify-center items-center text-black text-[13vw]"
     >
       <h1>Ready to stand out, not blend in?</h1>
     </div>

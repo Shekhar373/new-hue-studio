@@ -8,6 +8,7 @@ import NewFooter from "../components/common/NewFooter";
 import ParallexImg from "../components/HomeComp/ParallexImg";
 import HomeServices from "../components/HomeComp/HomeServices";
 import PinProject from "../components/HomeComp/PinProject";
+import Footer from "../components/common/Footer";
 
 const Home = () => {
   return (
@@ -23,6 +24,7 @@ const Home = () => {
       <Video />
       <KnowUs />
       <NewFooter />
+      {/* <Footer /> */}
     </div>
   );
 };
