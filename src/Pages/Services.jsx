@@ -2,7 +2,7 @@ import React from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { SplitText } from "gsap/all";
-import NewFooter from "../components/common/NewFooter";
+import NewFooter from "../components/common/Footer";
 import Testimonials from "../components/ServicesComp/Testimonials";
 import ServiceCard from "../components/ServicesComp/ServiceCard";
 

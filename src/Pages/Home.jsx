@@ -4,7 +4,7 @@ import Text1 from "../components/HomeComp/Text1";
 import Text2 from "../components/HomeComp/Text2";
 import Video from "../components/HomeComp/Video";
 import KnowUs from "../components/HomeComp/KnowUs";
-import NewFooter from "../components/common/NewFooter";
+import NewFooter from "../components/common/Footer";
 import ParallexImg from "../components/HomeComp/ParallexImg";
 import HomeServices from "../components/HomeComp/HomeServices";
 import PinProject from "../components/HomeComp/PinProject";

@@ -1,6 +1,6 @@
 
 import ContactMain from '../components/ContactComp/ContactMain'
-import NewFooter from '../components/common/NewFooter'
+import NewFooter from '../components/common/Footer'
 
 
 const Contact = () => {

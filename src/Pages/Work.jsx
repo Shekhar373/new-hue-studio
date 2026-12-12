@@ -1,5 +1,5 @@
 import React, { useRef } from 'react'
-import NewFooter from '../components/common/NewFooter'
+import NewFooter from '../components/common/Footer'
 import NewProjectCard from '../components/WorkComp/NewProjectCard'
 import WorkHeader from '../components/WorkComp/WorkHeader'
 
