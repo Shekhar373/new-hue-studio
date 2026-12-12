@@ -2,6 +2,7 @@ import React, { useRef, useLayoutEffect } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
 import { Link } from "react-router-dom";
+import TransitionLink from "../PageTransition/TransitionLink";
 
 const PinProject = () => {
   const outerRef = useRef(null);
@@ -140,7 +141,7 @@ const PinProject = () => {
                 {project.name}
               </h1>
             </div>
-            <Link to={`/work/${project.slug}`} key={project.slug} className="relative z-10">
+            <TransitionLink to={`/work/${project.slug}`} key={project.slug} className="relative z-10">
               <img
                 ref={(ref) => setImgRef(ref, idx)}
                 src={project.image}
@@ -163,7 +164,7 @@ const PinProject = () => {
               >
                 VIEW PROJECT
               </h5>
-            </Link>
+            </TransitionLink>
           </div>
         ))}
 

@@ -1,15 +1,14 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
-import React, { useState, useRef } from "react";
-import { Link } from "react-router-dom";
+import { useState, useRef } from "react";
 import { Cross as Hamburger } from "hamburger-react";
 import { SplitText } from "gsap/all";
+import TransitionLink from "../PageTransition/TransitionLink";
 
 gsap.registerPlugin(SplitText);
 
 const Fullscreennav = () => {
   const [open, setOpen] = useState(false);
-
   const container = useRef();
   const nav = useRef();
   const tl = useRef();
@@ -74,37 +73,37 @@ const Fullscreennav = () => {
         </div>
 
         <div className="fullscreen-nav-link text-center text-5xl sm:text-6xl md:text-8xl leading-[16vw] md:leading-[9vw]">
-          <Link
+          <TransitionLink
             className="inline-block border-t w-full"
             to="/"
             onClick={handleLinkClick}
           >
             Home
-          </Link>
+          </TransitionLink>
           <br />
-          <Link
+          <TransitionLink
             className="inline-block border-t w-full"
             to="/work"
             onClick={handleLinkClick}
           >
             Work
-          </Link>
+          </TransitionLink>
           <br />
-          <Link
+          <TransitionLink
             className="inline-block border-t w-full"
             to="/services"
             onClick={handleLinkClick}
           >
             Services
-          </Link>
+          </TransitionLink>
           <br />
-          <Link
+          <TransitionLink
             className="inline-block border-y w-full"
             to="/contact"
             onClick={handleLinkClick}
           >
             Contact
-          </Link>
+          </TransitionLink>
         </div>
 
         <div className="flex gap-4 py-5 w-full items-center ">

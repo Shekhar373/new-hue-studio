@@ -4,6 +4,7 @@ import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Fullscreennav from "../common/Fullscreennav";
 import { ScrollToPlugin } from "gsap/all";
+import TransitionLink from "../PageTransition/TransitionLink";
 
 const Fixed = () => {
   gsap.registerPlugin(ScrollToPlugin);
@@ -22,23 +23,21 @@ const Fixed = () => {
           onClick={home}
           className="cursor-pointer fixed mix-blend-difference z-40 pt-5 lg:pt-0 "
         >
-          <Link className=" transition-all" to="/">
+          <TransitionLink className=" transition-all" to="/">
             NEW HUE STUDIO
-          </Link>
+          </TransitionLink>
         </div>
         <div className="gap-2 lg:flex fixed lg:right-10 md:right-40 z-40 mix-blend-difference cursor-pointer hidden lg:visible">
-          <Link className="border-animate" to="/">
-            Home
-          </Link>
-          <Link className="border-animate" to="/work">
+          <TransitionLink to="/">Home</TransitionLink>
+          <TransitionLink className="border-animate" to="/work">
             Work
-          </Link>
-          <Link className="border-animate" to="/services">
+          </TransitionLink>
+          <TransitionLink className="border-animate" to="/services">
             Services
-          </Link>
-          <Link className="border-animate" to="/contact">
+          </TransitionLink>
+          <TransitionLink className="border-animate" to="/contact">
             Contact
-          </Link>
+          </TransitionLink>
         </div>
 
         <div className="fixed right-5 top-1 z-40 lg:hidden">

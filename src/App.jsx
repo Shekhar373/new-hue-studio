@@ -10,10 +10,8 @@ import gsap from 'gsap'
 import Fixed from './components/HomeComp/Fixed'
 import ProjectDetails from './components/WorkComp/ProjectDetails'
 import ScrollToTop from './components/common/ScrollToTop'
-import NewPageTransition from './components/common/NewPageTransition'
 import Cursor from './components/common/Cursor'
-
-
+import PageTransition from './components/PageTransition/PageTransition'
 
 const App = () => {
 
@@ -56,7 +54,7 @@ const App = () => {
         className='bg-[#EBEAE4]'
         >
           <ScrollToTop />
-          <NewPageTransition>
+          <PageTransition>
             <Routes>
               <Route path='/' element={<Home />} />
               <Route path='/work' element={<Work />} />
@@ -64,7 +62,7 @@ const App = () => {
               <Route path='/services' element={<Services />} />
               <Route path='/contact' element={<Contact />} />
             </Routes>
-          </NewPageTransition>
+          </PageTransition>
         </div>
       </div>
     </>

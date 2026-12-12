@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
 import { useGSAP } from "@gsap/react";
+import TransitionLink from "../PageTransition/TransitionLink";
 
 const NewProjectCard = () => {
   gsap.registerPlugin(ScrollTrigger);
@@ -37,7 +38,7 @@ const NewProjectCard = () => {
   return (
     <div className="flex flex-col">
       {projects.map((project) => (
-        <Link to={`/work/${project.slug}`} key={project.slug}>
+        <TransitionLink to={`/work/${project.slug}`} key={project.slug}>
           <div className="h-[40vh] lg:h-screen w-full workcard-main overflow-hidden relative">
             <div className="clip-wrapper h-full w-full">
               <img
@@ -47,7 +48,7 @@ const NewProjectCard = () => {
               />
             </div>
           </div>
-        </Link>
+        </TransitionLink>
       ))}
     </div>
   );
