@@ -16,10 +16,10 @@ const Home = () => {
       <NewHero />
       <div className="bg-black">
         <Text1 />
+      <PinProject />
         <ParallexImg />
         <HomeServices />
       </div>
-      <PinProject />
       <Text2 />
       <Video />
       <KnowUs />

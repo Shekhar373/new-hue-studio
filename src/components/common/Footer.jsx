@@ -124,8 +124,8 @@ export default function Footer() {
         </div>
 
         {/* Details and links */}
-        <div className="grid gap-10 border-t border-[#2a2a28] px-5 py-10 sm:grid-cols-2 sm:px-8 lg:grid-cols-3 lg:gap-12 lg:px-12">
-          <div className="sm:col-span-2 lg:col-span-1">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 border-t border-[#2a2a28] px-5 py-10 sm:px-8 lg:grid-cols-3 lg:gap-12 lg:px-12">
+          <div className="col-span-2 lg:col-span-1">
             <p className={LABEL}>New business</p>
             <a href={`mailto:${EMAIL}`} className="block break-all text-lg leading-loose hover:text-[#FF3503]">
               {EMAIL}
